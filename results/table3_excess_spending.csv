@@ -1,0 +1,5 @@
+"outcome","model","excess_per_person","excess_lo","excess_hi","national_bn","national_lo_bn","national_hi_bn"
+"Total health care expenditure (US$)","model 1",4345.23,3013.65,5676.82,78.11,54.17,102.04
+"Total health care expenditure (US$)","model 2",2840.25,1568.22,4112.29,51.05,28.19,73.92
+"Expenditure excluding levothyroxine itself (US$)","model 1",4241.38,2909.8,5572.96,76.24,52.3,100.17
+"Expenditure excluding levothyroxine itself (US$)","model 2",2734.99,1462.68,4007.3,49.16,26.29,72.03

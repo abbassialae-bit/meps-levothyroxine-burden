@@ -1,0 +1,21 @@
+"outcome","model","LT4_mean","controls_mean","ratio","rr_lo","rr_hi","p","excess","excess_lo","excess_hi"
+"Total health care expenditure (US$)","model 1",15975,7670.8,1.3736,1.2585,1.4993,2.7114e-12,4345.2,3013.6,5676.8
+"Total health care expenditure (US$)","model 2",15975,7670.8,1.2162,1.1199,1.3209,3.8534e-06,2840.3,1568.2,4112.3
+"Expenditure excluding levothyroxine itself (US$)","model 1",15873,7670.8,1.3646,1.2497,1.4901,9.2501e-12,4241.4,2909.8,5573
+"Expenditure excluding levothyroxine itself (US$)","model 2",15873,7670.8,1.2082,1.112,1.3127,8.952e-06,2735,1462.7,4007.3
+"Non-prescription expenditure (US$)","model 1",11974,5804,1.3515,1.2227,1.4938,5.5213e-09,3114.1,1955.2,4272.9
+"Non-prescription expenditure (US$)","model 2",11974,5804,1.2155,1.1044,1.3378,7.0886e-05,2123,1005,3241.1
+"Prescription drug expenditure (US$)","model 1",4001,1866.8,1.4422,1.2351,1.684,4.2079e-06,1226.8,663.2,1790.4
+"Prescription drug expenditure (US$)","model 2",4001,1866.8,1.213,1.0426,1.4112,0.012474,702.5,131.26,1273.7
+"Out-of-pocket expenditure (US$)","model 1",1908,1019.3,1.2515,1.1422,1.3713,1.7704e-06,383.46,216.16,550.76
+"Out-of-pocket expenditure (US$)","model 2",1908,1019.3,1.1606,1.0604,1.2703,0.0012589,264.02,96.983,431.05
+"Office-based visits","model 1",12.378,6.7623,1.2463,1.184,1.3119,2.0167e-16,2.4463,1.8425,3.0501
+"Office-based visits","model 2",12.378,6.7623,1.123,1.0692,1.1795,4.2161e-06,1.3553,0.76553,1.9451
+"Hospital outpatient visits","model 1",2.2819,0.94933,1.509,1.3509,1.6855,8.0113e-13,0.76969,0.52585,1.0135
+"Hospital outpatient visits","model 2",2.2819,0.94933,1.3236,1.1864,1.4766,6.2633e-07,0.55785,0.31527,0.80043
+"Emergency room visits","model 1",0.29859,0.19296,1.1192,1.0025,1.2494,0.045092,0.031793,-0.00035572,0.063941
+"Emergency room visits","model 2",0.29859,0.19296,0.98666,0.88845,1.0957,0.80143,-0.0040383,-0.035373,0.027297
+"Hospital discharges","model 1",0.17565,0.084851,1.2464,1.0994,1.4131,0.00060432,0.034728,0.013288,0.056167
+"Hospital discharges","model 2",0.17565,0.084851,1.1092,0.98489,1.2492,0.087343,0.017294,-0.00322,0.037808
+"Work days missed (employed adults)","model 1",5.9586,4.1551,1.2351,1.0771,1.4161,0.0025377,1.134,0.33411,1.9339
+"Work days missed (employed adults)","model 2",5.9586,4.1551,1.1231,0.98401,1.2818,0.085149,0.65299,-0.12536,1.4313
